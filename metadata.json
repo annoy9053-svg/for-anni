@@ -1,0 +1,6 @@
+{
+  "name": "For Anni",
+  "description": "An ultra-premium interactive digital love experience & birthday keepsake for Anni.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
